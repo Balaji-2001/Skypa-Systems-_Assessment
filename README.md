@@ -1,1 +1,0 @@
-# Skypa-Systems-_Assessment
